@@ -57,7 +57,7 @@ It can filter by coin (`mints=`) or by trade size (`min_sol=`), and it can send 
 
 ## How it compares with PumpPortal
 
-We ran a 24-hour test (December 27 to 28, 2026) with both sockets open side by side in Germany, Seoul and St. Louis. PumpPortal's free WebSocket sent 46.3% to 46.8% of the pump.fun launches that landed on chain. This stream sent 99.97% from Seoul and St. Louis, and 99.2% from Germany. PumpPortal charges 0.01 SOL per 10,000 messages for trades. The counts, the costs and the method are on [the comparison page](https://pumpdata.fun/pump-fun-stream-vs-pumpportal).
+We ran a 24-hour test (December 27 to 28, 2026) with both sockets open side by side in Germany, Seoul and St. Louis. Of the 54,286 pump.fun launches that landed on chain and any of the test's sockets sent, PumpPortal's free WebSocket sent 46.3%. This stream sent 99.97% from Seoul and St. Louis, and 98.1% from Germany. PumpPortal charges 0.01 SOL per 10,000 messages for trades. The counts, the costs and the method are on [the comparison page](https://pumpdata.fun/pump-fun-stream-vs-pumpportal).
 
 ## History
 
